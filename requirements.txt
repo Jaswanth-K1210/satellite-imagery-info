@@ -1,0 +1,13 @@
+torch
+torchvision
+transformers
+peft
+albumentations
+opencv-python
+pillow
+datasets
+wandb
+gradio
+pandas
+scikit-learn
+tqdm

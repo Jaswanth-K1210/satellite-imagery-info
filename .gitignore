@@ -1,0 +1,33 @@
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Data folders (too large for GitHub)
+data/
+
+# Model weights
+*.pt
+*.pth
+*.bin
+*.safetensors
+
+# W&B local logs
+wandb/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
